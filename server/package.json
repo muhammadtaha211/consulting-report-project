@@ -6,9 +6,12 @@
   "scripts": {
     "dev": "tsx watch server.ts",
     "build": "tsc",
-    "start": "node dist/server.js"
+    "start": "node dist/server.js",
+    "test": "tsx --test tests/*.test.ts",
+    "preview-prompt": "tsx scripts/previewPrompt.ts"
   },
   "dependencies": {
+    "@google/genai": "^3.9.0",
     "dotenv": "^16.4.5",
     "express": "^4.21.2",
     "path": "^0.12.7",
